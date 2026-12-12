@@ -4,7 +4,7 @@
   "description": "After class lessons - skillspace",
   "icons": [
     {
-      "src": "images/favicon.svg",
+      "src": "image/favicon.svg",
       "sizes": "512x512",
       "type": "image/svg+xml"
     }
