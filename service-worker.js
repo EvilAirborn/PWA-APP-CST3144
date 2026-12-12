@@ -1,4 +1,4 @@
-var cacheName = 'skillspace-v1';
+var cacheName = 'skillspace-v2';
 var cacheFiles = [
     "index.html",
     "products.js",
